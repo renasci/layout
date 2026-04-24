@@ -1,0 +1,23 @@
+.c-footer {
+    height: 40px;
+    background-color: $black;
+    max-width: 1600px;
+    margin: 0 auto;
+    color: $white--dark;
+    font-size: 0.625rem;
+    font-family: $open-sans;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  }
+  
+  .footer-color-letter {
+    color: $color-main--light;
+  }
+  

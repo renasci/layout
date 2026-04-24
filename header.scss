@@ -1,0 +1,61 @@
+.c-header {
+    height: 50px;
+    max-width: 1140px;
+    margin: 0 auto;
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    position: relative;
+  }
+  
+  .c-contact {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    font-size: 0.875rem;
+    font-family: $open-sans;
+    color: $white--dark;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+  
+    &__text {
+      display: none;
+    }
+  }
+  
+  .c-nav-acc {
+    margin: 0;
+    list-style-type: none;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    font-size: 1.125rem;
+    font-family: $open-sans;
+    background-color: $color-main;
+    padding: 15px;
+  
+    &__item {
+      color: $white--dark;
+      padding: 0 15px;
+      line-height: 2;
+  
+      &:hover {
+        text-shadow: 0 0 1px $white--dark;
+      }
+    }
+  }

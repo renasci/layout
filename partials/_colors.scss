@@ -1,0 +1,27 @@
+$color-main--lighten: #4ec6ab;
+$color-main--light: #46bfa9;
+$color-main: #1abc9c;
+$color-main--dark: #43ac9a; 
+$gray--light: #959595;
+$gray: #515151;
+$gray--dark: #555252;
+$gray--darken: #373737; 
+$gray--darkest: #2d3237; 
+$white:#ffffff;
+$white--dark: #fefefe;
+$white--darken: #fffcfc;
+$white--darkest: #e9f0fd;
+$black--lightest: #1f1212;
+$black--lighten: #0f0101;
+$black--light: #030000;
+$black: #000000;
+$product-item-footer-bgcolor: #323232;
+$product-item-footer-bgcolor-price: lighten($product-item-footer-bgcolor, 35%);
+$product-item-footer-bgcolor-hover: $color-main;
+$product-item-footer-bgcolor-price-hover: desaturate(
+  lighten($product-item-footer-bgcolor-hover, 25%),
+  22%
+);
+$product-item-hover-border: rgba(255, 255, 255, 0.3);
+$product-item-hover-color: rgba(0, 0, 0, 0.549);
+$service-item-text-color: #000000;

@@ -1,0 +1,116 @@
+
+.c-review {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+   
+    &__customer-image {
+      height: 222px;
+      width: 222px;
+      -ms-flex-preferred-size: 100%;
+      flex-basis: 100%;
+      border-radius: 50%;
+      -webkit-border-radius: 50%;
+      -moz-border-radius: 50%;
+      -ms-border-radius: 50%;
+      -o-border-radius: 50%;
+      background: url(images/user_sprite_big.png);
+    }
+  
+    &__customer-review {
+      text-align: center;
+      font-family: $open-sans-light;
+      font-size: 0.875rem;
+      color: $gray;
+      margin: 35px 0 25px 0;
+      line-height: 1.786;
+    }
+  
+    &__customer-name {
+      font-size: 1.125rem;
+      font-family: $open-sans-bold;
+      color: $color-main;
+  
+      &::before,
+      &::after {
+        content: "-";
+      }
+    }
+  
+    &__customer-adress {
+      color: $gray;
+      font-size: 0.875rem;
+      font-family: $open-sans-light;
+    }
+  }
+    
+.customer-image1 {
+    background-position: -15px -50px;
+  }
+  .customer-image2 {
+    background-position: -300px -30px;
+  }
+  
+  .customer-image3 {
+    background-position: -580px -10px;
+  }
+  
+  .c-customer-label {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    height: auto;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+   
+    &__image {
+      cursor: pointer;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      margin: 10px;
+      height: 72px;
+      width: 72px;
+      border-radius: 50%;
+      -webkit-border-radius: 50%;
+      -moz-border-radius: 50%;
+      -ms-border-radius: 50%;
+      -o-border-radius: 50%;
+      border: 3px solid $black--light;
+      margin-top: 30px;
+  
+      &:hover {
+        border-color: $color-main--lighten;
+      }
+  
+      &:active {
+        border-color: darken($color-main--lighten, 20%);
+      }
+    }
+  }
+  
+  .customer-label1 {
+    background: url(images/user_sprite.png);
+    background-position: 4px -5px;
+  }
+  
+  .customer-label2 {
+    background: url(images/user_sprite.png);
+    background-position: -102px -5px;
+  }
+  
+  .customer-label3 {
+    background: url(images/user_sprite.png);
+    background-position: -204px -5px;
+  }
+  

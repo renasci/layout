@@ -1,0 +1,61 @@
+
+$roboto-black: "Roboto Black";
+$roboto: "Roboto";
+$roboto-light: "Roboto Light";
+$roboto-bold: "Roboto Bold";
+$roboto-regular: "Roboto";
+$open-sans: "Open Sans";
+$open-sans-light: "Open Sans Light";
+$open-sans-semibold: "Open Sans Semibold";
+$open-sans-bold: "Open Sans Bold";
+$open-sans-extra-bold: "Open Sans Exrtabold";
+
+@font-face {
+  font-family: "Roboto Black";
+  src: url(fonts/Roboto/Roboto-Black.ttf);
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url(fonts/Roboto/Roboto-Regular.ttf);
+}
+
+@font-face {
+  font-family: "Open Sans Light";
+  src: url(fonts/open_sans-light.ttf);
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src: url(fonts/open-sans.ttf);
+}
+
+@font-face {
+  font-family: "Open Sans Semibold";
+  src: url(fonts/open_sans_semibold.ttf);
+}
+
+@font-face {
+  font-family: "Open Sans Bold";
+  src: url(fonts/open_sans_bold.ttf);
+}
+
+@font-face {
+  font-family: "Open Sans Exrtabold";
+  src: url(fonts/open-sans-extrabold.ttf);
+}
+
+@font-face {
+  font-family: "Roboto Light";
+  src: url(fonts/Roboto/Roboto-Light.ttf);
+}
+
+@font-face {
+  font-family: "Roboto Bold";
+  src: url(fonts/Roboto/Roboto-Bold.ttf);
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url(fonts/Roboto/Roboto-Regular.ttf);
+}

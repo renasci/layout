@@ -1,0 +1,131 @@
+.c-slider {
+    background: url(images/slider.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 300px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    position: relative;
+  
+    &__title {
+      font-size: 1.875rem;
+      color: $white--darken;
+      text-transform: uppercase;
+      text-align: center;
+  
+      &--roboto {
+        @extend .c-slider__title;
+        font-family: $roboto-light;
+      }
+  
+      &--roboto-bold {
+        @extend .c-slider__title;
+        font-family: $roboto-bold;
+        color: $color-main;
+      }
+  
+      &--sans {
+        @extend .c-slider__title;
+        font-family: $open-sans;
+      }
+  
+      &--sans-bold {
+        @extend .c-slider__title;
+        font-family: $open-sans-semibold;
+        color: $color-main;
+      }
+    }
+  
+    &__btn {
+      font-family: $roboto-regular;
+      font-size: 0.875rem;
+      color: $white;
+      width: 116px;
+      height: 38px;
+      border: 2px solid $color-main;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+      -webkit-box-pack: center;
+      -ms-flex-pack: center;
+      justify-content: center;
+      text-transform: uppercase;
+  
+      &:hover {
+        background-color: $color-main;
+      }
+  
+      &:active {
+        background-color: darken($color-main, 20%);
+        border-color: darken($color-main, 20%);
+      }
+    }
+  
+    &__btn-next {
+      width: 50px;
+      height: 50px;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      background-color: $color-main--lighten;
+      opacity: 0.651;
+      position: absolute;
+      bottom: 0;
+      right: 50%;
+      transform: translateX(150%);
+      -webkit-transform: translateX(150%);
+      -moz-transform: translateX(150%);
+      -ms-transform: translateX(150%);
+      -o-transform: translateX(150%);
+  
+      &:hover {
+        background-color: $color-main;
+        opacity: 1;
+      }
+  
+      &:active {
+        background-color: darken($color-main, 20%);
+      }
+    }
+  
+    &__btn-previous {
+      width: 50px;
+      height: 50px;
+      background-color: $color-main--lighten;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      opacity: 0.651;
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-150%);
+      -webkit-transform: translateX(-150%);
+      -moz-transform: translateX(-150%);
+      -ms-transform: translateX(-150%);
+      -o-transform: translateX(-150%);
+  
+      &:hover {
+        background-color: $color-main;
+        opacity: 1;
+      }
+  
+      &:active {
+        background-color: darken($color-main, 20%);
+      }
+    }
+  }

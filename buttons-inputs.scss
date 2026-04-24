@@ -1,0 +1,241 @@
+
+.c-filter-btn {
+    color: $gray--dark;
+    padding: 2px 3px;
+    font-size: 1rem;
+    font-family: $roboto;
+    text-transform: uppercase;
+    position: relative;
+    border: 1px solid $gray--light;
+    border-radius: 3px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+    margin: 5px;
+  
+    &:hover {
+      color: $white;
+      background-color: $color-main;
+      border-color: $color-main;
+     
+      &::after {
+        content: "8";
+        border-radius: 50%;
+        border: 1px solid $gray--darken;
+        background-color: $white;
+        color: $color-main;
+        width: 36px;
+        height: 36px;
+        position: absolute;
+        top: -33px;
+        right: -7px;
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        justify-content: center;
+      }
+    }
+   
+    &:active {
+      background-color: darken($color-main, 20%);
+      border-color: darken($color-main, 20%);
+    }
+  }
+    
+.c-button-submit {
+    margin: 15px;
+    height: 50px;
+    width: 151px;
+    color: $white;
+    font-size: 1rem;
+    font-family: $roboto;
+    text-transform: uppercase;
+    background-color: $color-main--light;
+    border: none;
+  
+    &:hover {
+      transform: scale(1.03);
+      -webkit-transform: scale(1.03);
+      -moz-transform: scale(1.03);
+      -ms-transform: scale(1.03);
+      -o-transform: scale(1.03);
+      -webkit-box-shadow: 0 0 4px $color-main--light;
+  
+      box-shadow: 0 0 4px $color-main--light;
+    }
+  
+    &:active {
+      background-color: darken($color-main--light, 20%);
+      -webkit-box-shadow: 0 0 4px darken($color-main--light, 20%);
+      box-shadow: 0 0 4px darken($color-main--light, 20%);
+    }
+  }
+  
+
+  [type="radio"] {
+    visibility: hidden;
+    position: absolute;
+  }
+  
+  input {
+    &:checked + .l-review {
+      display: -webkit-box;
+      display: -ms-flexbox;
+    }
+  }
+
+  
+#mailing-input {
+  height: 60px;
+  width: 100%;
+  max-width: 540px;
+  border: 0;
+  padding-left: 30px;
+  -webkit-box-shadow: none;
+  box-shadow: none;
+  border-radius: 5px;
+
+  &::-webkit-input-placeholder {
+    font-size: 1rem;
+    font-family: $open-sans-light;
+    color: $gray--dark;
+  }
+
+  &:-ms-input-placeholder {
+    font-size: 1rem;
+    font-family: $open-sans-light;
+    color: $gray--dark;
+  }
+
+  &::placeholder {
+    font-size: 1rem;
+    font-family: $open-sans-light;
+    color: $gray--dark;
+  }
+
+  &:hover::-webkit-input-placeholder {
+    color: $color-main--lighten;
+  }
+
+  &:hover:-ms-input-placeholder {
+    color: $color-main--lighten;
+  }
+
+  &:hover::placeholder {
+    color: $color-main--lighten;
+  }
+
+  &:active::-webkit-input-placeholder {
+    color: darken($color-main--lighten, 20%);
+  }
+
+  &:active:-ms-input-placeholder {
+    color: darken($color-main--lighten, 20%);
+  }
+
+  &:active::placeholder {
+    color: darken($color-main--lighten, 20%);
+  }
+
+  &:focus {
+    outline: none;
+    -webkit-box-shadow: 0 0 10px $white;
+    box-shadow: 0 0 10px $white;
+  }
+}
+
+
+.c-input {
+  margin: 15px;
+  height: 48px;
+  -ms-flex-preferred-size: calc(100% - 30px);
+  flex-basis: calc(100% - 30px);
+  background-color: transparent;
+  border: 1px solid $white;
+  color: $white;
+  font-size: 1.125rem;
+  min-width: 0;
+  font-family: $roboto;
+  padding-left: 19px;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+
+  &::-webkit-input-placeholder {
+    color: $white;
+  }
+
+  &:-ms-input-placeholder {
+    color: $white;
+  }
+
+  &::placeholder {
+    color: $white;
+  }
+
+  &:hover {
+    border-color: $color-main--light;
+
+    &::-webkit-input-placeholder {
+      color: $color-main--dark;
+    }
+
+    &:-ms-input-placeholder {
+      color: $color-main--dark;
+    }
+
+    &::placeholder {
+      color: $color-main--dark;
+    }
+  }
+}
+
+.c-text-area {
+  resize: none;
+  margin: 15px;
+  height: 117px;
+  -ms-flex-preferred-size: calc(100% - 30px);
+  flex-basis: calc(100% - 30px);
+  background-color: transparent;
+  border: 1px solid $white;
+  color: $white;
+  font-size: 1.125rem;
+  font-family: $roboto;
+  padding: 19px 0 0 19px;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+
+  &::-webkit-input-placeholder {
+    color: $white;
+  }
+
+  &:-ms-input-placeholder {
+    color: $white;
+  }
+
+  &::placeholder {
+    color: $white;
+  }
+
+  &:hover {
+    border-color: $color-main--light;
+
+    &::-webkit-input-placeholder {
+      color: $color-main--dark;
+    }
+
+    &:-ms-input-placeholder {
+      color: $color-main--dark;
+    }
+
+    &::placeholder {
+      color: $color-main--dark;
+    }
+  }
+}
+

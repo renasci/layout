@@ -1,0 +1,124 @@
+.c-menu-section {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    max-width: 1140px;
+    margin: 0 auto;
+    height: 89px;
+  }
+  
+  .c-logo {
+    width: 81px;
+    margin: 0 15px;
+    text-transform: uppercase;
+    font-size: 1.875rem;
+    font-family: $roboto-light;
+  
+    &__color-letter {
+      font-family: $roboto-black;
+      color: $color-main;
+    }
+  }
+  
+  .c-nav-pages {
+    max-width: 475px;
+    margin: 0 auto;
+    padding: 5px 0;
+    list-style-type: none;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    text-transform: uppercase;
+    font-family: $open-sans-bold;
+    font-size: 0.875rem;
+    overflow: scroll;
+  
+    &__item {
+      color: $black--lightest;
+      padding: 0 5px;
+      word-wrap: normal;
+      white-space: nowrap;
+  
+      &:hover {
+        color: $color-main;
+      }
+    }
+  }
+  
+  .c-cart {
+    color: $black--lighten;
+    text-transform: uppercase;
+    font-size: 1.125rem;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    font-family: $open-sans;
+    margin: 0 15px;
+    width: 141px;
+  
+    &__title {
+      display: block;
+      width: 74px;
+      
+    }
+  
+    &__search {
+      margin: 7px;
+    }
+  
+    &__numb-items {
+      font-size: 0.875rem;
+      color: $color-main;
+      border: 1px solid $black;
+      width: 18px;
+      height: 18px;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+      -webkit-box-pack: center;
+      -ms-flex-pack: center;
+      justify-content: center;
+      position: relative;
+      background-color: $white;
+      margin: 0 3px 0 7px;
+  
+      &::after {
+        content: "";
+        border: 1px solid $black;
+        border-radius: 50%;
+        width: 12px;
+        height: 12px;
+        position: absolute;
+        left: 50%;
+        z-index: -1;
+        transform: translate(-50%, -70%);
+        -webkit-transform: translate(-50%, -70%);
+        -moz-transform: translate(-50%, -70%);
+        -ms-transform: translate(-50%, -70%);
+        -o-transform: translate(-50%, -70%);
+      }
+    }
+  }
+  
+  
+  
+  
+  
+  
